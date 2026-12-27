@@ -2,6 +2,8 @@
 
 **A concept for a long-lived, planetary-scale intelligent infrastructure**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677228.svg)](https://doi.org/10.5281/zenodo.25677228)
+
 <p align="center">
   <img src="images/guardian_of_humanity.png" alt="Guardian of Humanity — the keeper of civilization, with the Earth and the three missions" width="100%">
 </p>
