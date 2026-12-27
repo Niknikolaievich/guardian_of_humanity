@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Guardian of Humanity: A Concept for a Long-Lived, Planetary-Scale Intelligent Infrastructure"
+authors:
+  - family-names: "Grebnev"
+    given-names: "Nikolai"
+version: "1.0"
+doi: "10.5281/zenodo.25677228"
+license: "CC-BY-4.0"
+url: "https://github.com/Niknikolaievich/guardian_of_humanity"
+type: "software"
+keywords:
+  - "artificial intelligence"
+  - "AI safety"
+  - "global threats"
+  - "international cooperation"
+  - "intellectual security"
+  - "countering hostile AI"
+  - "environmental security"
+  - "preservation of civilizational knowledge"
+  - "continual learning"
+  - "independent verification"
