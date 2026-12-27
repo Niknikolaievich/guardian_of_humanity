@@ -11,6 +11,7 @@
   <a href="https://orcid.org/0009-0005-3794-0287">ORCID 0009-0005-3794-0287</a> ·
   GitHub <a href="https://github.com/Niknikolaievich">Niknikolaievich</a><br>
   Preprint v1.0 · 2026-12-27 · English · License CC BY 4.0
+  DOI: [10.5281/zenodo.25677227](https://doi.org/10.5281/zenodo.25677227)
 </p>
 
 <p align="center">
@@ -92,4 +93,4 @@ This repository publishes a **concept and a proposed architecture** as a preprin
 
 ## Citation
 
-Grebnev, N. (2026). *Guardian of Humanity: A Concept for a Long-Lived, Planetary-Scale Intelligent Infrastructure* (Version 1.0) [Preprint]. https://github.com/Niknikolaievich/guardian_of_humanity · DOI: assigned upon Zenodo publication.
+Grebnev, N. (2026). *Guardian of Humanity: A Concept for a Long-Lived, Planetary-Scale Intelligent Infrastructure* (Version 1.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25677227
