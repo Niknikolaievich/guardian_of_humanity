@@ -16,7 +16,7 @@
 <p align="center">
   <a href="guardian_of_humanity_v1.0_en.pdf"><b>📄 Read the full paper (PDF, 105 pp.)</b></a>
   &nbsp;·&nbsp;
-  <a href="index.html"><b>🧮 Power &amp; capacity calculator</b></a>
+  <a href="https://niknikolaievich.github.io/guardian_of_humanity/"><b>🧮 Power &amp; capacity calculator</b></a>
 </p>
 
 ---
